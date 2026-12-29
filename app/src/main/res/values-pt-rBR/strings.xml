@@ -6,10 +6,10 @@
     <string name="action_about">Sobre / Ajuda</string>
     <string name="action_donate">Doar</string>
     <string name="intro_auto_title">
-        modo automático de bloquear os anúncios!
+        Modo Automático
     </string>
     <string name="intro_auto_content">
-        O modo automático pode ajudá-lo a bloquear cada anúncios para o seu dispositivo
+        O modo automático pode ajudá-lo a bloquear todos os anúncios no seu dispositivo.
     </string>
     <string name="intro_manual_title">
         Modo Manual
@@ -51,9 +51,9 @@
     <string name="msg_show_launcher_icon">Mostrar ícone na tela inicial</string>
     <string name="msg_mode_apply">Aplicar</string>
     <string name="msg_mode_applied">Modo %1$s aplicado</string>
-    <string name="msg_block_num">Bloqueado %d ads</string>
-    <string name="msg_ad_networks">Ad Internet:</string>
-    <string name="msg_ads_blocked">Ads Bloqueado:</string>
+    <string name="msg_block_num">%d anúncios bloqueados</string>
+    <string name="msg_ad_networks">Redes de anúncios:</string>
+    <string name="msg_ads_blocked">Anúncios bloqueados:</string>
     <string name="msg_not_detected">Não detectado</string>
     <string name="msg_wait">Aguarde…</string>
     <string name="msg_app_launch_fail">Este aplicativo não pode ser iniciado</string>
